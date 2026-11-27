@@ -43,3 +43,8 @@
 **软件与数据。** GIS Live Pro 是独立开发的第三方工具。部分空间分析需要相应的 Esri 扩展许可。任务所需的数据可能发送到所选模型服务，具体取决于任务及知识库、截图反馈设置。请勿把密钥、激活码或敏感数据发到 GitHub Issues。
 
 **图件与部署。** 科研或正式业务使用前请复核数据来源、坐标系、分析参数和成果。部分预览安装包可能触发 Windows SmartScreen 提示。商业使用与批量部署请向发行方确认授权范围。
+
+
+## 许可与责任
+
+[软件许可](LICENSE.md) · [商业授权](LICENSE-COMMERCIAL.md) · [隐私与责任](PRIVACY-AND-RESPONSIBILITY.md) · [第三方许可与商标](THIRD-PARTY-NOTICES.md)
