@@ -11,7 +11,7 @@ GIS Live 连接本机的 ArcGIS Pro 或 ArcMap。地图和布局在原生窗口�
 **两种方式都需要先激活这台电脑上的 GIS Live。**
 
 - **在 GIS Live 里对话**　打开「模型连接」，填写模型 API 地址、模型 ID 和 API Key，再发送制图任务。
-- **在豆包或 DeepSeek Harness 里对话**　在支持本地 MCP 的客户端配置 `arcmap-live` 连接器，再从该客户端发送任务。豆包电脑版可使用自定义 HTTP MCP，DeepSeek Harness 可使用 stdio MCP。使用客户端自己的模型，无需在 GIS Live 面板重复填写模型 API Key。
+- **在豆包， DeepSeek Harness 或其他agent里对话**　在支持本地 MCP 的客户端配置 `arcmap-live` 连接器，再从该客户端发送任务。豆包电脑版可使用自定义 HTTP MCP，DeepSeek Harness 可使用 stdio MCP同理其他Ai agent也可以调用。使用客户端自己的模型，无需在 GIS Live 面板重复填写模型 API Key。
 
 > **试一句**　帮我用 GIS Live，把当前工程的站点图层做成一张分布专题图，导出 PDF 并保存可编辑工程。
 
