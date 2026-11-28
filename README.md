@@ -1,4 +1,4 @@
-# GIS Live 
+# GIS Live Pro
 
 **一句话在 ArcGIS Pro 或 ArcMap 里制图，成果可继续编辑。**
 
