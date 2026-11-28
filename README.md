@@ -36,7 +36,7 @@
 
 ![ArcGIS Pro 原生地形布局与 GIS Live 面板](images/arcgis-pro-live.jpg)
 
-*左侧为外部 MCP 客户端协同控制，中间为 ArcGIS Pro 原生山地地形布局成图，右侧为 GIS Live 内嵌面板。*
+*左侧为外部 MCP 客户端（豆包）协同控制，中间为 ArcGIS Pro 原生山地地形布局成图，右侧为 GIS Live 内嵌面板。*
 
 **先查数据，再制图。** GIS Live 可以检查图层和坐标系，调用缓冲区、裁剪等地理处理工具，也可以根据站点、DEM 或土地覆盖数据制作专题图。
 
